@@ -22,7 +22,7 @@
 <body>
 
 <h1>Zásady ochrany osobních údajů - Mihnutí</h1>
-<p class="datum">Poslední aktualizace: 20. srpna 2026</p>
+<p class="datum">Poslední aktualizace: 2. září 2026</p>
 
 <p>Tyto zásady popisují, jaká data aplikace Mihnutí zpracovává, proč,
 a jaká máš práva. Aplikace je určená jen pro uživatele od 18 let.</p>
@@ -43,18 +43,18 @@ data váží.</p>
   <li><strong>Anonymní ID zařízení</strong> (Firebase Auth UID) -
     technický identifikátor bez osobních údajů, používá se jen k
     rozlišení "tvůj vzkaz" od "cizí vzkazy" a k párování shod.</li>
-  <li><strong>Bod na mapě a okruh</strong>, který si sám zvolíš při
-    vytváření vzkazu - slouží k porovnání polohy s ostatními vzkazy.
-    Pokud zvolíš možnost "Ano, právě teď" a odpovíš "Stojím na místě",
-    aplikace tenhle bod místo ručního označení na mapě zjistí z GPS
-    tvého zařízení - poloha se automaticky ani na pozadí dál
-    nesleduje, appka ji jen na tvé výslovné tlačítko "Aktualizovat
-    polohu" může znovu načíst, pokud první odhad nesedí. Zvolíš-li
-    místo toho "Jedu dopravním prostředkem", aplikace GPS polohu vůbec
-    nepoužije a nabídne stejný výběr linky/zastávky jako u ruční volby
-    Doprava.</li>
+  <li><strong>Bod na mapě a okruh</strong> - buď ho sám zvolíš
+    klepnutím na mapu, nebo (u volby "Ano, právě teď") ho aplikace
+    zjistí z GPS tvého zařízení. Poloha se nesleduje na pozadí ani
+    opakovaně - aplikace ji načte jen ve chvíli, kdy si volbu "Ano,
+    právě teď" sám spustíš, a případně ještě jednou, když klepneš
+    na tlačítko "Aktualizovat polohu". Uložený bod je
+    <strong>zaokrouhlený</strong> (na přibližně 10 metrů), takže z
+    něj nejde určit přesné místo.</li>
   <li><strong>Časový údaj</strong>, kdy jsi danou osobu potkal
-    (přesné nebo přibližné datum a čas), který sám zadáš.</li>
+    (přesné nebo přibližné datum a čas), který sám zadáš, nebo který
+    si u volby "Ano, právě teď" aplikace doplní sama (dnešní den a
+    aktuální hodina).</li>
   <li><strong>Popis vzhledu</strong> - text, který dobrovolně
     vyplníš (vlastní popis i popis hledané osoby). Aplikace
     nezpracovává fotografie ani biometrické údaje, jen text, který
@@ -66,11 +66,17 @@ data váží.</p>
     nahlášeného a nepovinný text důvodu).</li>
 </ul>
 
-<p>Aplikace <strong>nesbírá</strong> polohu na pozadí (zná jen bod,
-který sám ručně označíš na mapě, nebo - pokud zvolíš "Ano, právě teď"
-a odpovíš "Stojím na místě" - bod zjištěný z GPS tvého zařízení, který
-si na tvé výslovné tlačítko můžeš nechat znovu načíst), nemá žádné
+<p>Aplikace <strong>nesbírá</strong> polohu na pozadí, nemá žádné
 reklamy ani analytické/sledovací nástroje třetích stran.</p>
+
+<h2>Kdo tvůj vzkaz vidí</h2>
+<p>Aby aplikace mohla hledat shody, porovnává tvůj vzkaz s vzkazy
+ostatních uživatelů přímo v jejich zařízení. To znamená, že
+<strong>přibližný bod, čas a popis u aktivního vzkazu jsou dostupné
+ostatním přihlášeným uživatelům aplikace</strong>. Proto aplikace
+ukládá jen zaokrouhlenou polohu a nikde nežádá tvé jméno ani
+kontakt - dokud si ho v chatu sám neprozradíš, zůstáváš anonymní.
+Text zpráv v chatu vidí jen druhá strana té konkrétní konverzace.</p>
 
 <h2>Proč se data zpracovávají</h2>
 <p>Výhradně za účelem fungování aplikace samotné - porovnání tvého
@@ -94,10 +100,10 @@ dokud ho nepřepíšeš novým.</p>
 <p>Zprávy v chatu se po smazání vzkazu <strong>automaticky
 nemažou</strong> - jsou sdílené s druhou stranou konverzace.
 Jednotlivou zprávu (kterou jsi napsal ty) můžeš smazat kdykoli
-přímo v chatu. K dispozici je i tlačítko "Smazat konverzaci",
-které smaže úplně celou konverzaci najednou - to ale smaže i
-zprávy od druhé strany, protože se nedrží zvlášť kopie pro
-každou stranu.</p>
+přímo v chatu; tím zmizí i druhé straně. Tlačítko "Smazat
+konverzaci" naproti tomu schová celou konverzaci <strong>jen
+tobě</strong> - z "Moje shody" i z historie. Z databáze se nic
+nemaže a druhá strana konverzaci i historii má dál.</p>
 
 <h2>Tvá práva</h2>
 <p>Máš právo:</p>
