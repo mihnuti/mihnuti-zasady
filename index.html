@@ -22,7 +22,7 @@
 <body>
 
 <h1>Zásady ochrany osobních údajů - Mihnutí</h1>
-<p class="datum">Poslední aktualizace: 2. září 2026</p>
+<p class="datum">Poslední aktualizace: 3. září 2026</p>
 
 <p>Tyto zásady popisují, jaká data aplikace Mihnutí zpracovává, proč,
 a jaká máš práva. Aplikace je určená jen pro uživatele od 18 let.</p>
@@ -64,10 +64,19 @@ data váží.</p>
   <li><strong>Obsah nahlášení</strong>, pokud aplikaci použiješ k
     nahlášení jiného uživatele (ukládá se tvé anonymní ID, ID
     nahlášeného a nepovinný text důvodu).</li>
+  <li><strong>Diagnostika pádů</strong> - když aplikace spadne nebo
+    narazí na neočekávanou chybu, odešle technické hlášení přes
+    službu Firebase Crashlytics (společnost Google): typ zařízení,
+    verze systému Android, verze aplikace, čas a technický výpis
+    místa v kódu, kde k chybě došlo. Hlášení <strong>neobsahuje</strong>
+    obsah tvého vzkazu, popisu ani zpráv v chatu. Slouží výhradně k
+    hledání a opravě chyb.</li>
 </ul>
 
 <p>Aplikace <strong>nesbírá</strong> polohu na pozadí, nemá žádné
-reklamy ani analytické/sledovací nástroje třetích stran.</p>
+reklamy ani nástroje pro sledování chování uživatele či cílení
+reklamy. Jediný nástroj třetí strany je Firebase Crashlytics popsaný
+výše, který slouží jen k hlášení pádů aplikace.</p>
 
 <h2>Kdo tvůj vzkaz vidí</h2>
 <p>Aby aplikace mohla hledat shody, porovnává tvůj vzkaz s vzkazy
@@ -86,8 +95,9 @@ se pravděpodobně jedná o stejné setkání.</p>
 
 <h2>Kde se data ukládají</h2>
 <p>Data se ukládají v databázi Firebase (Google Firestore, Google
-Anonymous Authentication) - zpracovatelem dat je tak i společnost
-Google, podle vlastních zásad Google
+Anonymous Authentication) a hlášení o pádech ve službě Firebase
+Crashlytics - zpracovatelem dat je tak i společnost Google, podle
+vlastních zásad Google
 (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).</p>
 
 <h2>Jak dlouho se data uchovávají</h2>
@@ -96,6 +106,9 @@ vzkaz</strong> - při uložení nového vzkazu se ten předchozí
 automaticky přepíše. Vzkaz se uchovává, dokud ho sám nesmažeš (jde
 to kdykoli přímo v aplikaci - "Můj vzkaz" → "Smazat vzkaz") nebo
 dokud ho nepřepíšeš novým.</p>
+
+<p>Hlášení o pádech aplikace se ve službě Firebase Crashlytics
+uchovávají nejdéle 90 dní, pak je Google automaticky smaže.</p>
 
 <p>Zprávy v chatu se po smazání vzkazu <strong>automaticky
 nemažou</strong> - jsou sdílené s druhou stranou konverzace.
